@@ -1,0 +1,11 @@
+
+> cv-clone@0.0.0 dev
+> vite
+
+9:19:49 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+  VITE v7.3.0  ready in 286 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+9:21:58 AM [vite] (client) hmr update /src/index.css
