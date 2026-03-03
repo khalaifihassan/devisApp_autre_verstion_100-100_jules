@@ -1,0 +1,26 @@
+{
+  "common": {
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "download": "Download PDF",
+    "duplicate": "Duplicate",
+    "cancel": "Cancel",
+    "back": "Back"
+  },
+  "home": {
+    "title": "Create your professional CV",
+    "subtitle": "Fill the form, choose a template and download your CV in minutes.",
+    "cta": "Create a CV"
+  },
+  "editor": {
+    "personalInfo": "Personal Information",
+    "experience": "Professional Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "languages": "Languages",
+    "interests": "Interests",
+    "projects": "Projects",
+    "preview": "Preview"
+  }
+}
