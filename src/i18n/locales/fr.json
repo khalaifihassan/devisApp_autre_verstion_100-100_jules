@@ -1,0 +1,26 @@
+{
+  "common": {
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "download": "Télécharger PDF",
+    "duplicate": "Dupliquer",
+    "cancel": "Annuler",
+    "back": "Retour"
+  },
+  "home": {
+    "title": "Créez votre CV professionnel",
+    "subtitle": "Remplissez le formulaire, choisissez un modèle et téléchargez votre CV en quelques minutes.",
+    "cta": "Créer un CV"
+  },
+  "editor": {
+    "personalInfo": "Informations Personnelles",
+    "experience": "Expériences Professionnelles",
+    "education": "Formation",
+    "skills": "Compétences",
+    "languages": "Langues",
+    "interests": "Centres d'intérêt",
+    "projects": "Projets",
+    "preview": "Aperçu"
+  }
+}
