@@ -1,0 +1,47 @@
+{
+  "name": "tmp-vite",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "firebase": "11.1.0",
+    "framer-motion": "11.15.0",
+    "html2canvas": "^1.4.1",
+    "i18next": "23.16.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "0.468.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-hook-form": "7.54.0",
+    "react-i18next": "15.1.0",
+    "react-router-dom": "6.28.0",
+    "uuid": "11.0.0",
+    "zustand": "5.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.12.2",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.3",
+    "autoprefixer": "^10.5.0",
+    "eslint": "^10.2.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.5.0",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^3.4.1",
+    "typescript": "5.6.3",
+    "typescript-eslint": "^8.58.2",
+    "vite": "5.4.1"
+  }
+}
